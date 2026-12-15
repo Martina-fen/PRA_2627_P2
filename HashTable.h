@@ -53,7 +53,7 @@ class HashTable: public Dict<V> {
 	void insert(std::string key, V value) override{
 		int pos = h(key);	//crea la cubeta donde va
 		//Se busca con una entrada q solo tiene la clave (compara claves)
-		if (table[pos].search(TableEntry<V>(key) != -1)) {
+		if (table[pos].search(TableEntry<V>(key)) != -1) {
 			throw std::runtime_error("Key '" + key + "' already exists!");
 		}
 		table[pos].prepend(TableEntry<V>(key, value));  //Al principio de la cubeta
