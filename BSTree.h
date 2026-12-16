@@ -122,7 +122,7 @@ class BSTree {
 		}
 
 		//Lanzadra de search, devuelve el elemento del nodo encontrado
-		T seach(T e) const {
+		T search(T e) const {
 			return search(root, e)->elem;
 		}
 
