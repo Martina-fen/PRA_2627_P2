@@ -29,6 +29,16 @@ class TableEntry {
 				return !(te1==te2);
 		}
 
+		//Menor si su clave es menor(orden alfabetico)
+		friend bool operator<(const TableEntry<V> &te1, const TableEntry<V> &te2) {
+			return te1.key < te2.key;
+		}
+
+		//Mayor si su clave es mayor
+		friend bool operator>(const TableEntry<V> &te1, const TableEntry<V> &te2) {
+			return te1.key > te2.key;
+		}
+
 		//Formato 'clave => valor
 		friend std::ostream& operator<<(std::ostream &out, const TableEntry<V> &te) {
 			out << "('" << te.key << "' => " << te.value << ")";
