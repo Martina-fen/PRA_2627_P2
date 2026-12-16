@@ -96,7 +96,7 @@ class HashTable: public Dict<V> {
 			if (th.table[i].size() > 0) {
 				out <<std::endl;
 				for( int j = 0; j < th.table[i].size(); j++) {
-					out << " " << th.table[i].get(j) << std::endl;
+					out << "  " << th.table[i].get(j) << std::endl;
 				}
 			}
 			out << "]" << std::endl << std::endl;
